@@ -125,7 +125,7 @@ $mysqli->close();
                     <div class="card-body">
                         <h5 class="card-title"><i class="bi bi-person-fill me-2"></i> Role & Time</h5>
                         <p class="card-text fs-3 fw-bold">Admin (Head of Prison)</p>
-                        <p> <?= $time = date("Y-M-D, H-I-SA") ?></p>
+                        <p> <?= $time = date("Y-M-D, h:i A") ?></p>
                     </div>
                 </div>
             </div>
